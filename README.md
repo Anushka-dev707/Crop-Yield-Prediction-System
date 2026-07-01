@@ -169,18 +169,23 @@ AgriYield-AI/
 └── research_paper/
 ```
 
----
-
-## Application Screenshots
+## 📷 Application Screenshots
 
 ### Home Interface
-(Add Screenshot)
+
+![Home Interface](screenshots/home_page.png)
+
+---
 
 ### Prediction Module
-(Add Screenshot)
+
+![Prediction Module](screenshots/prediction_result.png)
+
+---
 
 ### Recommendation Engine
-(Add Screenshot)
+
+![Recommendation Engine](screenshots/recommendations.png)
 
 ---
 
